@@ -63,13 +63,10 @@ SUCCESS=$(find src/example-archive/*/working -name '*.c' \
             ! -name "cast_2.c" \
             ! -name "cast_3.c" \
             ! -name "cast_4.c" \
-            ! -name "for_1.c" \
-            ! -name "for_3.c" \
             ! -name "list_2.c" \
             ! -name "list_3.c" \
             ! -name "loop_2.c" \
             ! -name "loop_6.c" \
-            ! -name "loop_8.c" \
             ! -name "pointer_dec2.c" \
             ! -name "string_1.c" \
             ! -name "power_1.c" \
@@ -194,9 +191,6 @@ BUGGY="\
        src/example-archive/c-testsuite/working/00044.working.c \
        src/example-archive/c-testsuite/working/00006.working.c \
        src/example-archive/java_program_verification_challenges/working/00010_non_termination.c \
-       src/example-archive/simple-examples/working/for_1.c \
-       src/example-archive/simple-examples/working/for_3.c \
-       src/example-archive/simple-examples/working/loop_8.c \
        src/example-archive/simple-examples/working/pointer_dec2.c \
        src/example-archive/simple-examples/working/string_1.c \
        src/example-archive/c-testsuite/broken/error-proof/00138.err1.c \
